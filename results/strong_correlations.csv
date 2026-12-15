@@ -1,0 +1,4 @@
+feature A,feature B,correlation
+ExitRates,BounceRates,0.9012019218739415
+ProductRelated_Duration,ProductRelated,0.8513447334031387
+Informational_Duration,Informational,0.6338336693293789

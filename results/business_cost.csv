@@ -1,0 +1,7 @@
+policy,FN = 1 x FP,FN = 3 x FP,FN = 5 x FP,FN = 10 x FP
+KNN,191,453,715,1370
+SVM,179,409,639,1214
+Random Forest,163,369,575,1090
+XGBoost,189,325,461,801
+Target nobody,286,858,1430,2860
+Target everybody,1545,1545,1545,1545

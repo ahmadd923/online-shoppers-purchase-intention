@@ -1,0 +1,5 @@
+model,best parameters,best CV PR-AUC,CV std,candidates,search time (s)
+KNN,"{'n_neighbors': 81, 'p': 2, 'weights': 'distance', 'over-sampling ratio': 'none', 'K': 40}",0.7247938232581748,0.017086590440415158,24,30.019450399966445
+SVM,"{'C': np.float64(0.23299), 'class_weight': None, 'gamma': np.float64(0.0621), 'kernel': 'rbf', 'K': 30}",0.7027359284845771,0.027309669412194065,24,228.59316509997007
+Random Forest,"{'class_weight': None, 'max_depth': 8, 'max_features': 0.35, 'min_samples_leaf': 8, 'n_estimators': 300, 'K': 30}",0.7476805900956605,0.015928319523296066,24,227.97634890000336
+XGBoost,"{'balance': False, 'colsample_bytree': 0.5, 'learning_rate': 0.02, 'max_depth': 5, 'n_estimators': 300, 'subsample': 1.0, 'K': 40}",0.7467162950836348,0.01842958689387456,24,69.93069539999124

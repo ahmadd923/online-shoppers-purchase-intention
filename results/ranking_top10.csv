@@ -1,0 +1,11 @@
+rank,MI,RF impurity,XGB gain
+1,PageValues (0.163),PageValues (0.190),HasPageValue (0.533)
+2,HasPageValue (0.152),HasPageValue (0.162),Month_Nov (0.047)
+3,ExitRates (0.047),ExitRates (0.059),PageValues (0.039)
+4,TotalDuration (0.036),ProductRelated_Duration (0.053),Month_May (0.021)
+5,ProductRelated_Duration (0.035),TotalDuration (0.053),Month_Mar (0.019)
+6,AvgProductTime (0.024),AvgProductTime (0.048),Month_Sep (0.013)
+7,TotalPages (0.024),TotalPages (0.047),Region_9 (0.012)
+8,ProductRelated (0.024),ProductRelated (0.046),Month_Jul (0.012)
+9,Administrative_Duration (0.017),BounceRates (0.041),VisitorType_New_Visitor (0.012)
+10,BounceRates (0.016),Administrative_Duration (0.039),BounceRates (0.011)

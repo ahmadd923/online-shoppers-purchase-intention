@@ -1,0 +1,14 @@
+# Data are downloaded by the notebook
+online_shoppers_intention.csv
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

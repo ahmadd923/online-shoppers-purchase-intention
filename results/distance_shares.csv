@@ -1,0 +1,5 @@
+scaling,numerical columns,one-hot columns,one-hot share of squared distance (%),largest contributor,its share (%)
+none,14,56,5.2336818148347134e-05,TotalDuration,52.915191269531434
+standard,14,56,23.01244793073462,HasPageValue,5.499110862091016
+minmax,14,56,92.12352127184458,OperatingSystems_2,5.479951836868675
+log1p + standard,14,56,23.012447930734698,HasPageValue,5.499110862091035
