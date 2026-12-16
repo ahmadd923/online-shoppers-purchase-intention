@@ -46,13 +46,7 @@ Main findings:
 | [`scripts/build_report.py`](scripts/build_report.py) | Builds the PDF report from the files in `results/` |
 | [`requirements.txt`](requirements.txt) | Library versions used for the run |
 
-## Reproducing the results
 
-```bash
-pip install -r requirements.txt
-jupyter notebook purchase_intention_analysis.ipynb   # then: Restart Kernel and Run All Cells
-python scripts/build_report.py --student "Your Name" --student-id "ID" --instructor "Name" --ta "Name"
-```
 
 The notebook downloads the dataset from the UCI repository if `online_shoppers_intention.csv` is not next to it, and writes its outputs to `results/`. The full run takes about 12 minutes on a laptop, most of it in the hyperparameter search. With the listed versions, every number except the timings is reproducible. The report script uses Arial and Consolas when they are installed (Windows) and falls back to standard PDF fonts otherwise.
 
