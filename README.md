@@ -56,9 +56,7 @@ python scripts/build_report.py --student "Your Name" --student-id "ID" --instruc
 
 The notebook downloads the dataset from the UCI repository if `online_shoppers_intention.csv` is not next to it, and writes its outputs to `results/`. The full run takes about 12 minutes on a laptop, most of it in the hyperparameter search. With the listed versions, every number except the timings is reproducible. The report script uses Arial and Consolas when they are installed (Windows) and falls back to standard PDF fonts otherwise.
 
-## Context
 
-Completed as Assignment 1 of ENCS5141 Intelligent Systems Lab at Birzeit University.
 
 ## Data
 
